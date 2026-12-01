@@ -15,6 +15,13 @@ versions follow [Semantic Versioning](https://semver.org/).
 - `/readyz` reuses a successful database check for `READYZ_CACHE_SECONDS`. Platform health
   checks should use `/healthz` (docs/setup.md).
 
+### Fixed
+- Alembic no longer disables the app's existing loggers when migrations run in-process
+  (`disable_existing_loggers=False` in `migrations/env.py`).
+
+### Security
+- Bumped `nltk` to 3.10.4 and the OpenTelemetry packages to 1.45.2 for published advisories.
+
 ## [1.0.0] - 2026-10-27
 
 First release. A governed multi-agent coding agent:
